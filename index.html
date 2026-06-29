@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live News Feed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Project 04</p>
+      <h1>Live News Feed</h1>
+    </div>
+    <div class="status">
+      <span class="pulse"></span>
+      <span id="clock">Loading...</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="controls" aria-label="News controls">
+      <div class="search-box">
+        <label for="searchInput">Search News</label>
+        <input type="search" id="searchInput" placeholder="Search by title or source">
+      </div>
+
+      <div class="filter-group">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="World">World</button>
+        <button class="filter-btn" data-category="Technology">Technology</button>
+        <button class="filter-btn" data-category="Sports">Sports</button>
+        <button class="filter-btn" data-category="Business">Business</button>
+      </div>
+
+      <div class="actions">
+        <button id="refreshBtn">Refresh Now</button>
+        <button id="pauseBtn">Pause Live Feed</button>
+      </div>
+    </section>
+
+    <section class="summary" aria-label="Feed summary">
+      <div>
+        <span id="totalNews">0</span>
+        <p>Total News</p>
+      </div>
+      <div>
+        <span id="visibleNews">0</span>
+        <p>Showing</p>
+      </div>
+      <div>
+        <span id="latestCategory">All</span>
+        <p>Current Filter</p>
+      </div>
+    </section>
+
+    <section class="feed-area">
+      <div class="section-title">
+        <h2>Latest Updates</h2>
+        <p id="feedMessage">New headlines appear automatically.</p>
+      </div>
+      <div id="newsFeed" class="news-feed"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
